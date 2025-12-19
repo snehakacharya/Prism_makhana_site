@@ -1,0 +1,132 @@
+.cartPage {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.cartMain {
+    background: white;
+    padding: 20px;
+}
+
+.cartMain h1 {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.deselect {
+    font-size: 14px;
+    color: #007185;
+    margin-bottom: 10px;
+}
+
+.priceHeader {
+    text-align: right;
+    font-size: 14px;
+    color: #565959;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.itemList {
+    margin-top: 20px;
+}
+
+.cartItem {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.itemImage {
+    width: 180px;
+    height: 180px;
+    background: #f7f7f7;
+    flex-shrink: 0;
+}
+
+.itemInfo {
+    flex: 1;
+}
+
+.itemName {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.stock {
+    font-size: 12px;
+    color: #007600;
+    margin-bottom: 10px;
+}
+
+.itemActions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 12px;
+    color: #007185;
+}
+
+.itemActions select {
+    background: #F0F2F2;
+    border: 1px solid #D5D9D9;
+    padding: 5px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(213, 217, 217, .5);
+}
+
+.itemPrice {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.subtotalRow {
+    text-align: right;
+    padding-top: 15px;
+    font-size: 18px;
+}
+
+/* Sidebar */
+.checkoutSidebar {
+    height: fit-content;
+}
+
+.checkoutBox {
+    background: white;
+    padding: 20px;
+}
+
+.subtotalLarge {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.giftOption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.checkoutBtn {
+    display: block;
+    background: #ffd814;
+    border: 1px solid #fcd200;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .cartPage {
+        grid-template-columns: 1fr;
+    }
+}
